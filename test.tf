@@ -2,7 +2,7 @@
 variable "airflow_version" {
   description = "Airflow versions to deploy, defaults to AWS latest stable version (null)"
   type        = string
-  default     = null
+  default     = "latest"
 }
 
 resource "aws_mwaa_environment" "mwaa" {
