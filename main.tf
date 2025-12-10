@@ -22,3 +22,5 @@ resource "aws_s3_bucket" "my_bucket2" {
     Environment = "Dev"
   }
 }
+
+#this is a test comment
